@@ -1,0 +1,20 @@
+[
+  {
+    "config": "\u56fa\u5b9a\u03bc=0.70",
+    "brake_error_pct": 5.0,
+    "speed_error_kmh": 3.5,
+    "mu": 0.7
+  },
+  {
+    "config": "+\u81ea\u52a8\u7279\u5f81\u63d0\u53d6",
+    "brake_error_pct": 0.7,
+    "speed_error_kmh": 2.8,
+    "mu": 0.7
+  },
+  {
+    "config": "+\u52a8\u6001\u6469\u64e6\u7cfb\u6570\n(\u672c\u6587\u65b9\u6848)",
+    "brake_error_pct": 0.42,
+    "speed_error_kmh": 0.68,
+    "mu": 0.98
+  }
+]

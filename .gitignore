@@ -1,0 +1,17 @@
+# Heavy binary simulation data (regenerate with simulate_pipeline.py)
+data/**/*.npz
+data/**/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

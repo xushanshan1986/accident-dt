@@ -1,0 +1,32 @@
+[
+  {
+    "noise_sigma_m": 0.01,
+    "rmse_cm": 1.72,
+    "brake_error_pct": 0.56,
+    "speed_error_kmh": 0.58
+  },
+  {
+    "noise_sigma_m": 0.03,
+    "rmse_cm": 1.84,
+    "brake_error_pct": 1.13,
+    "speed_error_kmh": 1.02
+  },
+  {
+    "noise_sigma_m": 0.05,
+    "rmse_cm": 2.47,
+    "brake_error_pct": 2.8,
+    "speed_error_kmh": 2.0
+  },
+  {
+    "noise_sigma_m": 0.08,
+    "rmse_cm": 3.89,
+    "brake_error_pct": 6.53,
+    "speed_error_kmh": 3.97
+  },
+  {
+    "noise_sigma_m": 0.1,
+    "rmse_cm": 5.11,
+    "brake_error_pct": 11.05,
+    "speed_error_kmh": 6.29
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "interruption_s": 1,
+    "drift_m": 0.022,
+    "recoverable": true
+  },
+  {
+    "interruption_s": 2,
+    "drift_m": 0.06,
+    "recoverable": true
+  },
+  {
+    "interruption_s": 3,
+    "drift_m": 0.08,
+    "recoverable": true
+  },
+  {
+    "interruption_s": 5,
+    "drift_m": 0.127,
+    "recoverable": true
+  },
+  {
+    "interruption_s": 8,
+    "drift_m": 0.189,
+    "recoverable": false
+  },
+  {
+    "interruption_s": 10,
+    "drift_m": 0.248,
+    "recoverable": false
+  }
+]

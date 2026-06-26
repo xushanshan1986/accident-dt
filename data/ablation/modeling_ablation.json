@@ -1,0 +1,26 @@
+[
+  {
+    "config": "\u57fa\u7840LIO-SAM",
+    "rmse_cm": 18.5,
+    "drift_m": 0.47,
+    "max_error_cm": 27.0
+  },
+  {
+    "config": "+RTK\u7ea6\u675f",
+    "rmse_cm": 2.0,
+    "drift_m": 0.14,
+    "max_error_cm": 3.6
+  },
+  {
+    "config": "+\u52a8\u6001\u5254\u9664",
+    "rmse_cm": 2.0,
+    "drift_m": 0.1,
+    "max_error_cm": 3.6
+  },
+  {
+    "config": "+\u7279\u5f81\u589e\u5f3a\n(\u672c\u6587\u65b9\u6848)",
+    "rmse_cm": 2.1,
+    "drift_m": 0.08,
+    "max_error_cm": 3.6
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "retention_pct": 20,
+    "success_rate": 0.494,
+    "rmse_cm": 8.2
+  },
+  {
+    "retention_pct": 40,
+    "success_rate": 0.632,
+    "rmse_cm": 3.94
+  },
+  {
+    "retention_pct": 60,
+    "success_rate": 0.902,
+    "rmse_cm": 1.88
+  },
+  {
+    "retention_pct": 80,
+    "success_rate": 0.998,
+    "rmse_cm": 1.44
+  },
+  {
+    "retention_pct": 100,
+    "success_rate": 0.965,
+    "rmse_cm": 1.0
+  }
+]
